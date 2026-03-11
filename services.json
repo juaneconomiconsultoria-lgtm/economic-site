@@ -1,0 +1,234 @@
+{
+  "services": [
+    {
+      "id": "societario",
+      "number": "01",
+      "group": "Societário & Governança",
+      "tagline": "Estruturação Societária e Proteção Patrimonial",
+      "summary": "Reorganização planejada, governança corporativa e proteção do patrimônio empresarial e familiar.",
+      "intro": "A estrutura societária da sua empresa é o alicerce de toda a operação. Uma organização inadequada pode gerar conflitos entre sócios, elevada carga tributária, vulnerabilidades patrimoniais e dificuldades na sucessão do negócio.\n\nCom planejamento societário especializado, é possível proteger o patrimônio, reduzir impostos na transferência de bens, estruturar acordos de sócios com força judicial e criar mecanismos eficientes de governança para empresas familiares e corporativas.\n\nUma estrutura societária bem desenhada é a base para o crescimento sustentável, a perpetuidade do negócio e a segurança jurídica de todas as partes envolvidas.",
+      "strategies": [
+        "Reorganização Societária Planejada",
+        "Estruturação de Holdings Familiares e Rurais",
+        "Acordos de Sócios e Acionistas com força judicial",
+        "Planejamento Sucessório Empresarial",
+        "Proteção Patrimonial Estratégica",
+        "Implementação de Governança Corporativa",
+        "Reestruturação de Empresas Familiares",
+        "Gestão e Prevenção de Conflitos Societários"
+      ],
+      "didYouKnow": [
+        {
+          "title": "Holdings reduzem ITCMD em até 75%",
+          "text": "A estruturação de holdings patrimoniais pode reduzir o Imposto de Transmissão Causa Mortis em até 75%, protegendo o patrimônio familiar na sucessão."
+        },
+        {
+          "title": "Conflitos societários custam caro",
+          "text": "Mais de 60% das disputas entre sócios poderiam ser evitadas com um acordo societário bem estruturado previamente à criação da empresa."
+        },
+        {
+          "title": "Holding Rural: tributação de 2,28%",
+          "text": "Com a estruturação adequada de uma holding rural, a tributação efetiva sobre a atividade agrícola pode chegar a apenas 2,28% — em vez dos 15% a 25% do Lucro Real."
+        }
+      ],
+      "whatToDo": [
+        "Revisar periodicamente a estrutura societária da empresa",
+        "Formalizar acordos entre sócios antes que conflitos surjam",
+        "Planejar a sucessão empresarial com antecedência",
+        "Implementar instrumentos de governança corporativa",
+        "Avaliar a criação de holdings para proteção patrimonial"
+      ],
+      "whatWeDo": "Na Economic Consultoria, somos especialistas em transformar estruturas societárias complexas em arranjos claros, eficientes e protegidos. Nossa equipe jurídica e contábil atua de forma integrada para redesenhar a arquitetura da sua empresa com foco em proteção patrimonial, economia tributária e continuidade do negócio.\n\nDesde a elaboração de acordos de sócios com força executória judicial, passando pela criação de holdings familiares e rurais, até o planejamento sucessório completo — conduzimos cada etapa com precisão técnica e profundo conhecimento da legislação brasileira.\n\nNosso objetivo é que sua empresa tenha estruturas sólidas o suficiente para atravessar gerações, proteger o que foi construído e continuar crescendo com segurança.",
+      "steps": [
+        { "title": "Diagnóstico Societário", "description": "Análise detalhada da estrutura atual, identificação de vulnerabilidades e oportunidades" },
+        { "title": "Desenho da Estrutura", "description": "Elaboração da arquitetura societária ideal para os objetivos da empresa e família" },
+        { "title": "Implementação Jurídica", "description": "Formalização de acordos, contratos, holdings e registros em cartório e Junta Comercial" },
+        { "title": "Monitoramento Contínuo", "description": "Acompanhamento das mudanças legislativas e ajuste da estrutura conforme necessário" }
+      ]
+    },
+    {
+      "id": "tributario",
+      "number": "02",
+      "group": "Tributário & Fiscal",
+      "tagline": "Inteligência em Gestão Tributária",
+      "summary": "Planejamento tributário estratégico para reduzir a carga fiscal, garantir conformidade e aumentar a competitividade.",
+      "intro": "O cenário fiscal brasileiro é um dos mais complexos do mundo, com uma série de obrigações e particularidades que, se não gerenciadas corretamente, podem resultar em onerosos encargos para as empresas.\n\nMas, com o planejamento tributário adequado, feito por especialistas experientes, somados à utilização de ferramentas de ponta, é possível não apenas estar em conformidade, mas também otimizar a carga tributária, revelando oportunidades significativas de economia.\n\nTer uma gestão tributária inteligente pode ser um excelente diferencial competitivo, principalmente se o setor da sua empresa é muito concorrido.",
+      "strategies": [
+        "Planejamento Tributário Customizado",
+        "Diagnóstico preciso com análise avançada de dados",
+        "Identificação de Incentivos e Benefícios Fiscais",
+        "Análise e Simulação de Fiscalizações",
+        "Defesa em Autos de Infração Administrativos e Judiciais",
+        "Gestão de Teses Tributárias Inovadoras",
+        "Recuperação de Créditos Tributários",
+        "Monitoramento de Processos Tributários"
+      ],
+      "didYouKnow": [
+        {
+          "title": "Complexidade Fiscal",
+          "text": "O Brasil é um dos países com a legislação tributária mais complexa, sofrendo frequentes mudanças que exigem atualização constante."
+        },
+        {
+          "title": "Incentivos Fiscais",
+          "text": "Existem diversos programas de incentivos fiscais que podem beneficiar as empresas, mas muitos não são aproveitados por falta de conhecimento especializado."
+        },
+        {
+          "title": "Economia Através de Teses",
+          "text": "Muitas empresas têm conseguido economizar significativamente através de teses tributárias bem fundamentadas e levadas ao judiciário."
+        }
+      ],
+      "whatToDo": [
+        "Estar atualizada com as constantes mudanças na legislação",
+        "Realizar diagnósticos periódicos da situação tributária",
+        "Explorar oportunidades de benefícios e incentivos fiscais",
+        "Preparar-se adequadamente para eventuais fiscalizações",
+        "Monitorar e gerir processos tributários de forma proativa"
+      ],
+      "whatWeDo": "Em meio à complexidade do sistema tributário brasileiro, nossa missão é ser o farol que guia sua empresa por águas mais tranquilas e lucrativas. Nossos especialistas possuem mais de 14 anos de experiência, um grande volume de casos, consultas e processos.\n\nAlém de identificar oportunidades de economia, prevemos riscos e simulamos fiscalizações, garantindo a conformidade e otimização fiscal.\n\nDesde o planejamento tributário personalizado, passando pela defesa em processos, até a gestão de teses inovadoras, nossa equipe especializada está ao seu lado, transformando desafios fiscais em oportunidades de negócio.",
+      "steps": [
+        { "title": "Diagnóstico Tributário", "description": "Análise detalhada da situação fiscal atual da empresa" },
+        { "title": "Estruturação e Planejamento", "description": "Identificação de oportunidades e riscos tributários" },
+        { "title": "Implementação", "description": "Atuação prática para otimização fiscal e conformidade" },
+        { "title": "Monitoramento e Gestão", "description": "Acompanhamento constante de processos e mudanças legislativas" }
+      ]
+    },
+    {
+      "id": "ma-auditoria",
+      "number": "03",
+      "group": "M&A & Auditoria",
+      "tagline": "Expertise em Fusões, Aquisições e Due Diligence",
+      "summary": "Assessoria completa em transações de M&A e due diligence com segurança jurídica e precisão em cada etapa.",
+      "intro": "As operações de fusão e aquisição representam momentos decisivos na trajetória de qualquer empresa. Erros de avaliação, passivos ocultos não identificados ou contratos mal estruturados podem transformar uma oportunidade de crescimento em um sério problema financeiro e jurídico.\n\nCom uma equipe multidisciplinar especializada em M&A, a Economic Consultoria conduz todas as etapas das transações com precisão — desde a identificação de oportunidades e due diligence, até o fechamento do negócio e as obrigações pós-transação.\n\nNossa abordagem integrada — jurídica, contábil e tributária — garante que cada operação seja estruturada de forma a maximizar o valor para as partes envolvidas e minimizar os riscos.",
+      "strategies": [
+        "Due Diligence Societária e Regulatória",
+        "Due Diligence Cível e Contratual",
+        "Due Diligence Trabalhista e de Compliance",
+        "Due Diligence Tributária e Fiscal",
+        "Due Diligence Imobiliária e Ambiental",
+        "Estruturação de Memorandos de Entendimento",
+        "Elaboração de Contratos Definitivos e Acessórios",
+        "Gestão de Pós-Fechamento e Earn-Out"
+      ],
+      "didYouKnow": [
+        {
+          "title": "70% das M&As falham",
+          "text": "Estudos globais apontam que cerca de 70% das fusões e aquisições não atingem os resultados esperados — a maioria por due diligence inadequada ou integração mal planejada."
+        },
+        {
+          "title": "Passivos ocultos são comuns",
+          "text": "Em mais de 60% das due diligences realizadas, são identificados passivos tributários ou trabalhistas significativos que não estavam evidentes no balanço da empresa-alvo."
+        },
+        {
+          "title": "Estruturação tributária pode economizar muito",
+          "text": "A escolha correta do veículo societário para uma operação de M&A pode reduzir a carga tributária da transação em até 40%."
+        }
+      ],
+      "whatToDo": [
+        "Realizar due diligence completa antes de qualquer aquisição",
+        "Mapear todos os passivos contingentes da empresa-alvo",
+        "Estruturar cláusulas de representações e garantias nos contratos",
+        "Definir o modelo tributário mais eficiente para a transação",
+        "Planejar a integração pós-fechamento com antecedência"
+      ],
+      "whatWeDo": "A Economic Consultoria atua em todas as etapas das operações de M&A com uma equipe que combina expertise jurídica, tributária e financeira. Nossa abordagem começa com a análise estratégica da oportunidade, passa pela due diligence completa e culmina na estruturação e execução da transação com máxima segurança jurídica.\n\nIdentificamos riscos que outros não veem. Estruturamos operações que outros não conseguem. Nossos especialistas já assessoraram dezenas de transações de M&A em diferentes setores — desde pequenas operações familiares até negócios de grande porte envolvendo múltiplos estados.\n\nSeu negócio merece uma transação feita da forma certa, na primeira vez.",
+      "steps": [
+        { "title": "Análise de Viabilidade", "description": "Avaliação preliminar da oportunidade e estruturação do processo" },
+        { "title": "Due Diligence Completa", "description": "Levantamento detalhado de todos os riscos jurídicos, tributários e financeiros" },
+        { "title": "Estruturação da Operação", "description": "Elaboração dos documentos e contratos definitivos da transação" },
+        { "title": "Fechamento e Pós-Transação", "description": "Cumprimento das condições precedentes e gestão das obrigações de pós-fechamento" }
+      ]
+    },
+    {
+      "id": "imobiliario",
+      "number": "04",
+      "group": "Imobiliário · Jurídico · Internacional",
+      "tagline": "Soluções Jurídicas, Imobiliárias e Internacionais de Alto Padrão",
+      "summary": "Consultoria em negócios imobiliários, assessoria jurídica full service e estruturações patrimoniais internacionais.",
+      "intro": "O mercado imobiliário, o contencioso jurídico e as operações internacionais têm em comum a necessidade de expertise técnica profunda e um histórico comprovado de resultados. Qualquer erro pode resultar em perdas financeiras significativas ou exposição a riscos desnecessários.\n\nA Economic Consultoria oferece uma plataforma completa de serviços jurídicos e imobiliários, conectando profissionais altamente especializados em um modelo Full Service. Da transação imobiliária à defesa judicial, do planejamento patrimonial internacional à regularização de ativos no exterior.\n\nCom atuação em 17 estados e 8 países, nossa rede de especialistas garante cobertura completa para os desafios jurídicos e internacionais mais complexos.",
+      "strategies": [
+        "Assessoria em Transações Imobiliárias",
+        "Regularização de Imóveis e Títulos",
+        "Estruturação de Projetos Imobiliários",
+        "Consultoria Jurídica Contenciosa e Preventiva",
+        "Direito de Família, Trabalhista e Consumerista",
+        "Estruturação de Holdings Internacionais",
+        "Planejamento com Offshores e Trusts",
+        "Gestão de Transfer Price e Tratados de Dupla Tributação"
+      ],
+      "didYouKnow": [
+        {
+          "title": "Regularização imobiliária evita litígios",
+          "text": "Imóveis com documentação irregular são 3x mais propensos a disputas judiciais. A regularização preventiva protege o patrimônio e facilita transações futuras."
+        },
+        {
+          "title": "Offshores legais são mais comuns do que parecem",
+          "text": "Com a regulamentação de 2024 da Receita Federal, estruturas offshore bem declaradas são 100% legais e oferecem proteção patrimonial e eficiência fiscal significativas."
+        },
+        {
+          "title": "Transfer Pricing mudou em 2024",
+          "text": "O Brasil adotou as regras da OCDE de Transfer Pricing, criando novas obrigações — e oportunidades — para empresas com operações internacionais."
+        }
+      ],
+      "whatToDo": [
+        "Manter a documentação imobiliária sempre atualizada e regularizada",
+        "Buscar assessoria jurídica preventiva antes que litígios se instalem",
+        "Declarar e estruturar corretamente ativos no exterior",
+        "Verificar compliance com as novas regras de Transfer Pricing",
+        "Avaliar estruturas internacionais para proteção patrimonial"
+      ],
+      "whatWeDo": "Nossa equipe jurídica e imobiliária atua de forma integrada para oferecer soluções completas em todas as frentes. No imobiliário, assessoramos transações, regularizações e estruturações de projetos com segurança jurídica total. No contencioso, defendemos os interesses dos clientes em diversas esferas do direito.\n\nNo âmbito internacional, somos especialistas em estruturar operações além-fronteira com eficiência tributária: holdings internacionais, trusts, offshores declaradas, planejamento sucessório internacional e gestão de tratados de dupla tributação.\n\nSeja qual for o desafio — local ou global — temos os especialistas e o conhecimento para transformar complexidade em clareza e riscos em oportunidades.",
+      "steps": [
+        { "title": "Diagnóstico da Situação", "description": "Mapeamento completo dos ativos, contratos e exposições jurídicas" },
+        { "title": "Estruturação da Solução", "description": "Elaboração da estratégia jurídica, imobiliária ou internacional mais adequada" },
+        { "title": "Implementação e Formalização", "description": "Execução dos contratos, registros e documentos necessários" },
+        { "title": "Monitoramento e Suporte", "description": "Acompanhamento contínuo de processos, compliance e mudanças regulatórias" }
+      ]
+    },
+    {
+      "id": "fundos",
+      "number": "05",
+      "group": "Fundos de Investimento",
+      "tagline": "Estruturação e Gestão de Fundos de Alto Padrão",
+      "summary": "Assessoria especializada em FIPs, FIDCs, FIIs, CRAs e CRIs com expertise regulatória CMN, Bacen e CVM.",
+      "intro": "O mercado de fundos de investimento e securitização oferece oportunidades únicas de eficiência tributária e captação de recursos para empresas de todos os setores. No entanto, a complexidade regulatória — envolvendo CMN, Banco Central, CVM e múltiplas legislações — exige assessoria especializada de alto nível.\n\nA Economic Consultoria possui equipe dedicada à estruturação e gestão de fundos, com ampla experiência em operações de securitização de recebíveis, criação de FIPs, FIDCs, FIIs, além de emissão de CRAs e CRIs.\n\nNossa expertise regulatória abrange companhias abertas, instituições financeiras e gestoras de recursos — garantindo que cada estrutura seja montada em plena conformidade e com máxima eficiência.",
+      "strategies": [
+        "Estruturação de Fundos de Investimento em Participações (FIP)",
+        "Criação e Gestão de FIDCs (Fundos de Direitos Creditórios)",
+        "Estruturação de Fundos de Investimento Imobiliário (FII)",
+        "Emissão de CRA e CRI — Certificados de Recebíveis",
+        "Securitização de Recebíveis Agro e Imobiliários",
+        "Consultoria Regulatória CVM e Banco Central",
+        "Assessoria a Companhias Abertas e Gestoras",
+        "Due Diligence Regulatória e de Compliance"
+      ],
+      "didYouKnow": [
+        {
+          "title": "FIIs têm tributação zero para PF",
+          "text": "Fundos de Investimento Imobiliário (FIIs) distribuem rendimentos isentos de Imposto de Renda para pessoas físicas — uma das estruturas mais eficientes do mercado."
+        },
+        {
+          "title": "CRAs e CRIs cresceram 400% em 5 anos",
+          "text": "Os Certificados de Recebíveis do Agronegócio e Imobiliários se tornaram instrumentos populares de captação, com isenção de IR para investidores pessoas físicas."
+        },
+        {
+          "title": "FIDCs como ferramenta de capital de giro",
+          "text": "Empresas de médio porte utilizam FIDCs para antecipar recebíveis com taxas menores que as bancárias, melhorando o fluxo de caixa sem aumentar a alavancagem."
+        }
+      ],
+      "whatToDo": [
+        "Avaliar se a estrutura de fundo é adequada aos seus objetivos de captação",
+        "Garantir compliance com as normas CVM e regulamentação Bacen",
+        "Analisar os benefícios tributários disponíveis para cada estrutura",
+        "Manter documentação e relatórios regulatórios em dia",
+        "Revisar periodicamente a estrutura do fundo frente às mudanças normativas"
+      ],
+      "whatWeDo": "Nossa equipe especializada em fundos oferece suporte completo desde a concepção até a operação da estrutura. Assessoramos a escolha do veículo mais adequado — FIP, FIDC, FII, CRA ou CRI — considerando os objetivos do cliente, o perfil dos investidores e os requisitos regulatórios.\n\nCuidamos de toda a documentação regulatória perante CVM, Banco Central e demais órgãos, garantindo conformidade total desde o primeiro dia. Nossa experiência com companhias abertas, gestoras independentes e instituições financeiras nos permite antecipar exigências e evitar problemas regulatórios.\n\nDo projeto à realidade, transformamos estruturas complexas de investimento em instrumentos eficientes e seguros para sua empresa e seus investidores.",
+      "steps": [
+        { "title": "Análise e Estruturação", "description": "Definição do melhor veículo de fundo conforme os objetivos e perfil do cliente" },
+        { "title": "Documentação Regulatória", "description": "Elaboração de regulamentos, prospectos e documentos perante CVM e Bacen" },
+        { "title": "Constituição e Registro", "description": "Formalização do fundo junto aos órgãos reguladores e custodiantes" },
+        { "title": "Operação e Compliance", "description": "Suporte contínuo na gestão, relatórios obrigatórios e adequação normativa" }
+      ]
+    }
+  ]
+}

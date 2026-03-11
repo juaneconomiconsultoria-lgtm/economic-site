@@ -1,0 +1,65 @@
+{
+  "_info": {
+    "description": "Artigos da Economic Consultoria — atualizar manualmente ou via LinkedIn API",
+    "linkedin_company": "economic-consultoria",
+    "linkedin_url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+    "linkedin_profile": "https://www.linkedin.com/company/economic-consultoria",
+    "upgrade_note": "Para sincronização automática: configurar Vercel/Netlify Function com LinkedIn API (r_organization_social scope)"
+  },
+  "articles": [
+    {
+      "id": 1,
+      "category": "Tributário",
+      "date": "2026-02-18",
+      "title": "Reforma Tributária: O que muda para sua empresa em 2026",
+      "excerpt": "Análise das principais mudanças trazidas pela reforma e como planejar a transição fiscal de forma segura, aproveitando cada janela de oportunidade.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "6 min"
+    },
+    {
+      "id": 2,
+      "category": "Societário",
+      "date": "2026-01-28",
+      "title": "Holding Familiar: proteção patrimonial e planejamento sucessório",
+      "excerpt": "Como a estruturação de uma holding familiar pode reduzir a carga tributária em até 75% no ITCMD e garantir a continuidade do patrimônio entre gerações.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "5 min"
+    },
+    {
+      "id": 3,
+      "category": "M&A",
+      "date": "2026-01-10",
+      "title": "Due Diligence em M&A: os 5 riscos mais subestimados",
+      "excerpt": "Levantamento dos passivos ocultos mais frequentes em processos de fusão e aquisição — e por que ignorá-los pode comprometer toda a operação.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "7 min"
+    },
+    {
+      "id": 4,
+      "category": "Internacional",
+      "date": "2025-12-05",
+      "title": "Estruturações Offshore: regulamentação 2025 e oportunidades",
+      "excerpt": "Com a nova regulamentação da Receita Federal sobre offshores e trusts, o planejamento patrimonial internacional exige atenção redobrada — e abre novas possibilidades.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "8 min"
+    },
+    {
+      "id": 5,
+      "category": "Compliance",
+      "date": "2025-11-20",
+      "title": "Governança Corporativa como vantagem competitiva",
+      "excerpt": "Empresas com estruturas de governança sólidas captam crédito com mais facilidade, atraem investidores e mitigam conflitos societários antes que se tornem litígios.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "4 min"
+    },
+    {
+      "id": 6,
+      "category": "Imobiliário",
+      "date": "2025-10-30",
+      "title": "Fundos de Investimento Imobiliário: estruturação e benefícios fiscais",
+      "excerpt": "FIIs e FIPs imobiliários oferecem eficiência tributária significativa para grandes portfólios. Entenda quando estruturar e como a Economic pode auxiliar.",
+      "url": "https://www.linkedin.com/company/economic-consultoria/posts/",
+      "readTime": "5 min"
+    }
+  ]
+}
